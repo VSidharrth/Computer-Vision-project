@@ -1,0 +1,8 @@
+{
+  "model": "ssd_attention",
+  "path": "runs/train/ssd_attention/weights/best.pt",
+  "epochs": 3,
+  "timestamp": "2025-11-16T19:19:07.110391",
+  "success": true,
+  "best_loss": 6.016468027794716
+}

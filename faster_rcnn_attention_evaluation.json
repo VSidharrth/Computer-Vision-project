@@ -1,0 +1,13 @@
+{
+  "model": "faster_rcnn_attention",
+  "model_path": "runs\\train\\faster_rcnn_attention\\weights\\best.pt",
+  "timestamp": "2025-11-16T22:56:28.389677",
+  "evaluation": {
+    "mAP@0.5": 0.7912087911798091,
+    "mAP@0.5:0.95": 0.7912087911798091,
+    "IoU": 0.19546656851500785,
+    "Precision": 0.44171779140200984,
+    "F1": 0.5603112793925722,
+    "total_humans_detected": 489
+  }
+}

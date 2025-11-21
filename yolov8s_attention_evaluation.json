@@ -1,0 +1,16 @@
+{
+  "model": "yolov8s_attention",
+  "path": "runs\\train\\yolov8s_attention\\weights\\best.pt",
+  "epochs": 3,
+  "attention": "Transformer Multi-Head Self-Attention in Neck",
+  "architecture": "YOLOv8s + Transformer Attention (P5→P4→P3)",
+  "timestamp": "2025-11-16T22:52:42.824410",
+  "evaluation": {
+    "mAP@0.5": 0.8791208790886769,
+    "mAP@0.5:0.95": 0.8791208790886769,
+    "IoU": 0.2673031061622376,
+    "Precision": 0.8791208790886769,
+    "F1": 0.8391608341418284,
+    "total_humans_detected": 273
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "timestamp": "2025-11-16T19:25:25.303798",
+  "note": "Models tested directly without training",
+  "results": [
+    {
+      "model": "YOLOv8s (Pretrained)",
+      "mAP@0.5": 0.22814207649961554,
+      "mAP@0.5:0.95": 0.22814207649961554,
+      "IoU": 0.3916196176822093,
+      "Precision": 0.8978494623173199,
+      "Recall": 0.22814207649961554,
+      "F1": 0.3638344194187896,
+      "human_detections": 186,
+      "type": "pretrained_no_training"
+    },
+    {
+      "model": "Faster R-CNN (Pretrained)",
+      "mAP@0.5": 0.36065573769999104,
+      "mAP@0.5:0.95": 0.36065573769999104,
+      "IoU": 0.3507343992999059,
+      "Precision": 0.7857142856909013,
+      "Recall": 0.36065573769999104,
+      "F1": 0.4943820181500652,
+      "human_detections": 336,
+      "type": "pretrained_no_training"
+    },
+    {
+      "model": "SSD (Pretrained)",
+      "mAP@0.5": 0.265027322400751,
+      "mAP@0.5:0.95": 0.265027322400751,
+      "IoU": 0.365848096435495,
+      "Precision": 0.9238095237655328,
+      "Recall": 0.265027322400751,
+      "F1": 0.41188959312958384,
+      "human_detections": 210,
+      "type": "pretrained_no_training"
+    }
+  ]
+}
