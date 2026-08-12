@@ -811,5 +811,3 @@ It contains the project background, motivation, methodology, system design, impl
 **B. G. Rajath Siddarth**  
 **Paruchuri Sai**
 ---
-
-**Computer Vision Project — 2025**
